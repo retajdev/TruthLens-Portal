@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TruthLens AI</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: radial-gradient(
+                ellipse at top,
+                #193653,
+                #0b1729 55%,
+                #060e1c
+            );
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 650px;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 9px 18px;
+            border: 1px solid #315a79;
+            border-radius: 30px;
+            color: #7dd3fc;
+            font-size: 12px;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: clamp(40px, 9vw, 65px);
+            margin: 10px 0;
+            letter-spacing: -2px;
+        }
+
+        h1 span {
+            color: #38bdf8;
+        }
+
+        .subtitle {
+            font-size: 21px;
+            color: #cbd5e1;
+            margin: 10px 0;
+        }
+
+        .tagline {
+            color: #7dd3fc;
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin: 25px 0 35px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.045);
+            border: 1px solid #29445f;
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 18px;
+            text-align: left;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: #38bdf8;
+            transform: translateY(-3px);
+        }
+
+        .number {
+            color: #38bdf8;
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        .card h2 {
+            font-size: 23px;
+            margin: 12px 0;
+        }
+
+        .card p {
+            color: #a8bbd0;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .button {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            background: linear-gradient(
+                120deg,
+                #0369a1,
+                #0891b2
+            );
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            filter: brightness(1.2);
+        }
+
+        .secondary {
+            background: transparent;
+            border: 1px solid #38bdf8;
+            color: #7dd3fc;
+        }
+
+        footer {
+            border-top: 1px solid #29445f;
+            margin-top: 35px;
+            padding-top: 25px;
+            font-size: 13px;
+            color: #94a3b8;
+            line-height: 1.9;
+        }
+
+        footer strong {
+            color: #e2e8f0;
+        }
+
+        .footer-title {
+            color: #38bdf8;
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="badge">
+            ARTIFICIAL INTELLIGENCE PROJECT
+        </div>
+
+        <h1>TruthLens <span>AI</span></h1>
+
+        <p class="subtitle">
+            Fake News Detector
+        </p>
+
+        <p class="tagline">
+            EXPLORE · ANALYZE · LEARN
+        </p>
+
+        <section class="card">
+
+            <div class="number">01 / EXPLORE</div>
+
+            <h2>Try TruthLens AI</h2>
+
+            <p>
+                Experience our AI-powered news classifier
+                and explore how machine learning identifies
+                patterns in real and fake news.
+            </p>
+
+            <a class="button"
+               href="https://truthlens-ai-uot.streamlit.app/">
+                Launch Application &rarr;
+            </a>
+
+        </section>
+
+        <section class="card">
+
+            <div class="number">02 / LEARN</div>
+
+            <h2>Test Your Knowledge</h2>
+
+            <p>
+                Explore the concepts behind our project
+                through 10 interactive questions.
+            </p>
+
+            <a class="button secondary"
+               href="https://forms.gle/iWboaHWte9z4Rk4F9">
+                Start Challenge &rarr;
+            </a>
+
+        </section>
+
+        <footer>
+
+            <p class="footer-title">DEVELOPED BY</p>
+
+            <strong>Retaj Ahmed Alnasser Salem</strong>
+            <br>
+            <strong>Aya Naji Ahmed Al-Dayekh</strong>
+
+            <p class="footer-title">SUPERVISED BY</p>
+
+            <strong>Dr. Yusra Mohammed Maatouq</strong>
+
+            <p>
+                University of Tripoli<br>
+                Faculty of Engineering<br>
+                Department of Computer Engineering
+            </p>
+
+            <p>Academic Year 2026–2027</p>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
